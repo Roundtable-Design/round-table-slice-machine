@@ -1,3 +1,7 @@
 # Proxy BfL tester signup to Vercel (Next.js basePath /bible-for-life-testing)
 /bible-for-life-testing    https://bible-for-life-testing.vercel.app/bible-for-life-testing  200
 /bible-for-life-testing/*  https://bible-for-life-testing.vercel.app/bible-for-life-testing/:splat  200
+
+# Domain: round-table.co.uk -> roundtable-studio.com (after the proxy above)
+https://round-table.co.uk/*      https://roundtable-studio.com/:splat  301!
+https://www.round-table.co.uk/*  https://roundtable-studio.com/:splat  301!

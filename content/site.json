@@ -1,0 +1,11 @@
+{
+  "intro": "Roundtable is a London studio designing and building websites, platforms and apps for organisations with a purpose.",
+  "contact": {
+    "heading": "Say hello",
+    "addressLines": ["86-90 Paul Street", "London", "EC2A 4NE"],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=86-90+Paul+Street+London+EC2A+4NE",
+    "phoneDisplay": "+44 (0) 20 3322 2420",
+    "phoneHref": "+442033222420"
+  },
+  "clutchUrl": ""
+}

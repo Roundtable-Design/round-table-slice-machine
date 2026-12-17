@@ -9,3 +9,17 @@
   to = "https://bible-for-life-testing.vercel.app/bible-for-life-testing/:splat"
   status = 200
   force = true
+
+# Domain: round-table.co.uk -> roundtable-studio.com.
+# Kept after the /bible-for-life-testing proxy so that proxy behaves as before.
+[[redirects]]
+  from = "https://round-table.co.uk/*"
+  to = "https://roundtable-studio.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.round-table.co.uk/*"
+  to = "https://roundtable-studio.com/:splat"
+  status = 301
+  force = true
