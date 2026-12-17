@@ -1,31 +1,23 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  darkMode: "class",
   content: [
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./slices/**/*.{js,ts,jsx,tsx,mdx}",
+    "./pages/**/*.{js,ts,jsx,tsx}",
+    "./components/**/*.{js,ts,jsx,tsx}",
   ],
+  future: { hoverOnlyWhenSupported: true },
   theme: {
     fontFamily: {
-      display: ["founders-grotesk", "Sora", "Source Sans Pro", "sans-serif"],
-      body: ["founders-grotesk", "Sora", "Source Sans Pro", "sans-serif"],
+      sans: ["founders-grotesk", "Helvetica Neue", "Arial", "sans-serif"],
     },
     extend: {
-      keyframes: {
-        fadeInSlideDown: {
-          "0%": { opacity: "0", maxHeight: "0" },
-          "100%": { opacity: "1", maxHeight: "500px" },
-        },
-        fadeOutSlideUp: {
-          "0%": { opacity: "1", maxHeight: "500px" },
-          "100%": { opacity: "0", maxHeight: "0" },
-        },
+      colors: {
+        paper: "#F6F4EE", // warm off-white
+        ink: "#111110", // near-black
+        mute: "#77736A", // secondary text
+        rule: "#DAD6CB", // hairlines
+        accent: "#C4421A", // the one accent, used sparingly
       },
-      animation: {
-        fadeInSlideDown: "fadeInSlideDown 0.75s ease-in-out",
-        fadeOutSlideUp: "fadeOutSlideUp 0.75s ease-in-out",
-      },
+      maxWidth: { page: "1600px" },
     },
   },
   plugins: [],

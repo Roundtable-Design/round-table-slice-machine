@@ -1,0 +1,129 @@
+[
+  {
+    "slug": "the-jobs-foundation",
+    "title": "The Jobs Foundation",
+    "place": "United Kingdom",
+    "disciplines": [
+      "Website",
+      "Platform"
+    ],
+    "year": 2026,
+    "summary": "A new website and the Pledge platform for The Jobs Foundation.",
+    "liveUrl": null,
+    "image": null,
+    "tone": "#E4E1D5",
+    "draftFields": [
+      "disciplines",
+      "image",
+      "liveUrl",
+      "place"
+    ]
+  },
+  {
+    "slug": "forum-alesund",
+    "title": "Forum Ålesund",
+    "place": "Norway",
+    "disciplines": [
+      "Website",
+      "Design"
+    ],
+    "year": 2025,
+    "summary": "A website for Forum Ålesund in Norway.",
+    "liveUrl": null,
+    "image": null,
+    "tone": "#DCE0DC",
+    "draftFields": [
+      "disciplines",
+      "image",
+      "liveUrl",
+      "summary",
+      "year"
+    ]
+  },
+  {
+    "slug": "stewardship",
+    "title": "Stewardship",
+    "place": "United Kingdom",
+    "disciplines": [
+      "Website",
+      "Design"
+    ],
+    "year": 2025,
+    "summary": "A website for Stewardship.",
+    "liveUrl": null,
+    "image": null,
+    "tone": "#E6DFD2",
+    "draftFields": [
+      "disciplines",
+      "image",
+      "liveUrl",
+      "place",
+      "summary",
+      "year"
+    ]
+  },
+  {
+    "slug": "good-space",
+    "title": "Good Space",
+    "place": "United Kingdom",
+    "disciplines": [
+      "Website",
+      "Design"
+    ],
+    "year": 2024,
+    "summary": "A website for Good Space.",
+    "liveUrl": null,
+    "image": null,
+    "tone": "#DDE2E6",
+    "draftFields": [
+      "disciplines",
+      "image",
+      "liveUrl",
+      "place",
+      "summary",
+      "year"
+    ]
+  },
+  {
+    "slug": "avanos",
+    "title": "Avanos",
+    "place": "Southampton, UK",
+    "disciplines": [
+      "App",
+      "Design"
+    ],
+    "year": 2022,
+    "summary": "A mobile app developed in partnership with University Hospital Southampton NHS Foundation Trust.",
+    "liveUrl": null,
+    "image": "/posters/Avanos.jpg",
+    "imageBackground": "#FFFBEF",
+    "tone": "#FFFBEF",
+    "draftFields": [
+      "disciplines",
+      "liveUrl",
+      "place",
+      "year"
+    ]
+  },
+  {
+    "slug": "karibu-foundation",
+    "title": "Karibu Foundation",
+    "place": "Norway",
+    "disciplines": [
+      "Website",
+      "Design"
+    ],
+    "year": 2021,
+    "summary": "A website for the Karibu Foundation in Norway.",
+    "liveUrl": null,
+    "image": "/posters/Karibu.jpg",
+    "imageBackground": "#FFFBEF",
+    "tone": "#FFFBEF",
+    "draftFields": [
+      "disciplines",
+      "image",
+      "liveUrl",
+      "year"
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roundtable-studio.com/sitemap.xml
